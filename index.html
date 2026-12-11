@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TZURIX — Early backing. Real solutions.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#0A0A0A',
+            surface: '#111111',
+            paper: '#F7F6F2',
+            ink: '#0A0A0A',
+            muted: '#6B6B66',
+            hairlineDark: 'rgba(255, 255, 255, 0.14)',
+            hairlineLight: 'rgba(10, 10, 10, 0.14)',
+          },
+          letterSpacing: {
+            tighterDisplay: '-0.045em',
+            tightHeading: '-0.03em',
+            eyebrow: '0.2em',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Base editorial styling and smooth transitions */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0A0A0A;
+      color: #F7F6F2;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Subtle entrance animation for above-the-fold elements */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .delay-1 {
+      animation-delay: 0.08s;
+    }
+
+    .delay-2 {
+      animation-delay: 0.16s;
+    }
+
+    .delay-3 {
+      animation-delay: 0.24s;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #262626;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3F3F3F;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-paper selection:bg-paper selection:text-canvas overflow-x-hidden">
+  <!-- Minimal Top Navigation Bar -->
+  <header class="w-full border-b border-hairlineDark">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between">
+      <a
+        href="#top"
+        class="text-xs sm:text-sm font-semibold tracking-eyebrow uppercase text-paper hover:opacity-75 transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-paper rounded-sm py-1"
+      >
+        TZURIX
+      </a>
+
+      <nav aria-label="Primary Navigation" class="flex items-center gap-6 sm:gap-8">
+        <a
+          href="#about"
+          class="text-xs sm:text-sm text-neutral-400 hover:text-paper transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-paper rounded-sm py-1"
+        >
+          About
+        </a>
+        <a
+          href="#contact"
+          data-contact-trigger
+          class="text-xs sm:text-sm font-medium text-paper hover:opacity-75 transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-paper rounded-sm py-1"
+        >
+          Get in Touch
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION (High-Contrast Dark Editorial) -->
+    <section
+      aria-labelledby="hero-heading"
+      class="w-full border-b border-hairlineDark py-20 sm:py-28 lg:py-36"
+    >
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="max-w-4xl">
+          <!-- Eyebrow -->
+          <p class="opacity-0 animate-fade-up text-xs sm:text-sm font-semibold tracking-eyebrow uppercase text-neutral-400 mb-6 sm:mb-8">
+            TZURIX
+          </p>
+
+          <!-- Headline -->
+          <h1
+            id="hero-heading"
+            class="opacity-0 animate-fade-up delay-1 text-5xl sm:text-7xl lg:text-8xl font-semibold tracking-tighterDisplay leading-[1.02] text-paper mb-7 sm:mb-9"
+          >
+            Early backing. Real solutions.
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="opacity-0 animate-fade-up delay-2 text-lg sm:text-xl lg:text-2xl text-neutral-300 leading-relaxed max-w-2xl mb-10 sm:mb-12 font-normal">
+            Micro-venture capital, hands-on support, and practical solutions for founders building real businesses from the ground up.
+          </p>
+
+          <!-- Hero CTAs -->
+          <div class="opacity-0 animate-fade-up delay-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+            <button
+              type="button"
+              data-contact-trigger
+              class="inline-flex items-center justify-center px-6 py-4 rounded-md bg-paper text-canvas text-sm sm:text-base font-medium hover:bg-neutral-200 active:scale-[0.99] transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas focus-visible:ring-paper"
+            >
+              Start a Conversation
+            </button>
+
+            <button
+              type="button"
+              data-contact-trigger
+              class="inline-flex items-center justify-center px-6 py-4 rounded-md border border-hairlineDark bg-transparent text-paper text-sm sm:text-base font-medium hover:bg-white/5 active:scale-[0.99] transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas focus-visible:ring-paper"
+            >
+              Get in Touch
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / WHAT WE ARE SECTION (Crisp Light Paper Contrast) -->
+    <section
+      id="about"
+      aria-labelledby="about-heading"
+      class="w-full bg-paper text-ink border-b border-hairlineLight py-20 sm:py-28 lg:py-32"
+    >
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div class="lg:col-span-4">
+            <p class="text-xs font-semibold tracking-eyebrow uppercase text-muted pt-1">
+              WHAT WE ARE
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 max-w-3xl">
+            <h2
+              id="about-heading"
+              class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tightHeading leading-[1.1] text-ink mb-6 sm:mb-8"
+            >
+              Micro-VC without the red tape.
+            </h2>
+
+            <p class="text-lg sm:text-xl leading-relaxed text-neutral-800 font-normal">
+              Tzurix is a micro-venture firm backing early founders when momentum is still being earned. We bring early capital, hands-on support, and practical solutions—skipping the corporate runaround so you can move faster and build something that lasts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CALL TO ACTION & INTERACTIVE CONTACT FLOW -->
+    <section
+      id="contact"
+      aria-labelledby="contact-heading"
+      class="w-full bg-canvas text-paper py-20 sm:py-28 lg:py-36"
+    >
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <!-- Left Column: Heading, Subcopy & Direct Email -->
+          <div class="lg:col-span-5">
+            <p class="text-xs font-semibold tracking-eyebrow uppercase text-neutral-400 mb-4">
+              CONTACT
+            </p>
+
+            <h2
+              id="contact-heading"
+              class="text-4xl sm:text-5xl font-semibold tracking-tightHeading leading-[1.06] text-paper mb-4"
+            >
+              Ready to build?
+            </h2>
+
+            <p class="text-lg sm:text-xl text-neutral-300 leading-relaxed mb-8">
+              Tell us what you’re working on.
+            </p>
+
+            <!-- Direct Email Box -->
+            <div class="border-t border-hairlineDark pt-6">
+              <p class="text-xs uppercase tracking-wider text-neutral-400 mb-2">
+                Prefer direct email?
+              </p>
+              <a
+                href="mailto:info@tzurix.com"
+                class="text-sm sm:text-base font-medium text-paper underline underline-offset-4 decoration-neutral-600 hover:decoration-paper transition-colors"
+              >
+                info@tzurix.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form & Confirmation State -->
+          <div class="lg:col-span-7">
+            <div class="rounded-lg border border-hairlineDark bg-surface p-6 sm:p-8 lg:p-10">
+              <!-- FORM VIEW -->
+              <form id="contact-form" novalidate class="space-y-6">
+                <!-- Name & Email Row -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="founder-name" class="block text-xs font-medium uppercase tracking-wider text-neutral-300 mb-2">
+                      Name <span class="text-neutral-500">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="founder-name"
+                      name="name"
+                      autocomplete="name"
+                      placeholder="Your name"
+                      class="w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors"
+                    />
+                    <p id="name-error" class="mt-1.5 text-xs text-rose-400 hidden" role="alert"></p>
+                  </div>
+
+                  <div>
+                    <label for="founder-email" class="block text-xs font-medium uppercase tracking-wider text-neutral-300 mb-2">
+                      Email <span class="text-neutral-500">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      id="founder-email"
+                      name="email"
+                      autocomplete="email"
+                      placeholder="you@company.com"
+                      class="w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors"
+                    />
+                    <p id="email-error" class="mt-1.5 text-xs text-rose-400 hidden" role="alert"></p>
+                  </div>
+                </div>
+
+                <!-- Phone Number Field -->
+                <div>
+                  <label for="founder-phone" class="block text-xs font-medium uppercase tracking-wider text-neutral-300 mb-2">
+                    Phone Number <span class="text-neutral-500 normal-case tracking-normal">(optional)</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="founder-phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="(555) 123-4567"
+                    class="w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors"
+                  />
+                  <p id="phone-error" class="mt-1.5 text-xs text-rose-400 hidden" role="alert"></p>
+                </div>
+
+                <!-- What They're Working On -->
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="project-note" class="block text-xs font-medium uppercase tracking-wider text-neutral-300">
+                      What You’re Working On <span class="text-neutral-500">*</span>
+                    </label>
+                    <span id="note-counter" class="text-xs text-neutral-500">0 / 1200</span>
+                  </div>
+                  <textarea
+                    id="project-note"
+                    name="message"
+                    rows="4"
+                    maxlength="1200"
+                    placeholder="Share a quick note on what you're building, where things stand, or what you'd like to talk through..."
+                    class="w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors resize-y min-h-[112px]"
+                  ></textarea>
+                  <p id="message-error" class="mt-1.5 text-xs text-rose-400 hidden" role="alert"></p>
+                </div>
+
+                <!-- Form Error Banner (if needed) -->
+                <div id="form-banner-error" class="hidden rounded-md border border-rose-500/40 bg-rose-950/30 px-4 py-3 text-xs sm:text-sm text-rose-200" role="alert">
+                  Please check the highlighted fields above before sending.
+                </div>
+
+                <!-- Primary Submit Button -->
+                <div class="pt-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                  <button
+                    type="submit"
+                    id="submit-contact-btn"
+                    class="inline-flex items-center justify-center px-6 py-3.5 rounded-md bg-paper text-canvas text-sm sm:text-base font-medium hover:bg-neutral-200 active:scale-[0.99] transition-all cursor-pointer focus:outline-none focus:visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-surface focus-visible:ring-paper disabled:opacity-60 disabled:cursor-not-allowed"
+                  >
+                    Get in Touch
+                  </button>
+
+                  <a
+                    href="mailto:info@tzurix.com"
+                    class="text-xs sm:text-sm text-neutral-400 hover:text-paper transition-colors"
+                  >
+                    Email info@tzurix.com directly
+                  </a>
+                </div>
+
+                <!-- Inline Spreadsheet Setup Note (Collapsible) -->
+                <div class="border-t border-hairlineDark pt-4">
+                  <button
+                    type="button"
+                    id="toggle-sheet-setup-btn"
+                    aria-expanded="false"
+                    aria-controls="sheet-setup-panel"
+                    class="text-xs text-neutral-400 hover:text-paper underline underline-offset-4 decoration-neutral-600 hover:decoration-paper transition-colors cursor-pointer"
+                  >
+                    Google Sheet setup &amp; Apps Script guide
+                  </button>
+
+                  <div id="sheet-setup-panel" class="hidden mt-3 rounded-md bg-canvas border border-hairlineDark p-4 text-xs text-neutral-300 space-y-2.5">
+                    <p class="font-medium text-paper">Connect this form to a Google Sheet:</p>
+                    <ol class="list-decimal list-inside space-y-1 text-neutral-300 leading-relaxed">
+                      <li>Open your Google Sheet and go to <span class="text-paper">Extensions &rarr; Apps Script</span>.</li>
+                      <li>Add a <span class="text-paper">doPost(e)</span> function that parses <span class="text-paper">e.postData.contents</span> and appends <span class="text-paper">timestamp</span>, <span class="text-paper">name</span>, <span class="text-paper">email</span>, <span class="text-paper">phone</span>, and <span class="text-paper">message</span>.</li>
+                      <li>Deploy as a <span class="text-paper">Web app</span> with access set to <span class="text-paper">Anyone</span>, then paste the web app URL into <span class="text-paper">SHEET_WEBHOOK_URL</span> inside the script tag of <span class="text-paper">index.html</span>.</li>
+                    </ol>
+                    <p id="webhook-status-note" class="text-neutral-400 pt-1"></p>
+                  </div>
+                </div>
+              </form>
+
+              <!-- CONFIRMATION / SUMMARY VIEW (Hidden until valid submit) -->
+              <div id="confirmation-view" class="hidden space-y-6" aria-live="polite">
+                <div class="border-b border-hairlineDark pb-5">
+                  <p id="confirmation-eyebrow" class="text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2">
+                    NOTE RECEIVED
+                  </p>
+                  <h3 id="confirmation-heading" class="text-2xl sm:text-3xl font-semibold tracking-tightHeading text-paper">
+                    We have your note.
+                  </h3>
+                  <p id="confirmation-subcopy" class="text-sm sm:text-base text-neutral-300 mt-2">
+                    Here is a summary of what you shared with Tzurix. You can also reach out directly at{' '}
+                    <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">
+                      info@tzurix.com
+                    </a>.
+                  </p>
+                </div>
+
+                <!-- Summary Card -->
+                <div class="rounded-md bg-canvas border border-hairlineDark p-5 space-y-4 text-sm">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <span class="block text-xs uppercase tracking-wider text-neutral-400 mb-1">Name</span>
+                      <p id="summary-name" class="text-paper font-medium break-words"></p>
+                    </div>
+                    <div>
+                      <span class="block text-xs uppercase tracking-wider text-neutral-400 mb-1">Email</span>
+                      <p id="summary-email" class="text-paper font-medium break-all"></p>
+                    </div>
+                  </div>
+
+                  <div>
+                    <span class="block text-xs uppercase tracking-wider text-neutral-400 mb-1">Phone Number</span>
+                    <p id="summary-phone" class="text-paper font-medium break-words"></p>
+                  </div>
+
+                  <div>
+                    <span class="block text-xs uppercase tracking-wider text-neutral-400 mb-1">What You’re Working On</span>
+                    <p id="summary-message" class="text-neutral-200 whitespace-pre-line leading-relaxed break-words"></p>
+                  </div>
+                </div>
+
+                <!-- Copy Feedback -->
+                <p id="copy-summary-feedback" class="text-xs text-emerald-400 hidden" role="status">
+                  Summary copied to clipboard.
+                </p>
+
+                <!-- Confirmation Actions -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                  <button
+                    type="button"
+                    id="copy-summary-btn"
+                    class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-paper text-canvas text-sm font-medium hover:bg-neutral-200 transition-colors cursor-pointer"
+                  >
+                    Copy Details
+                  </button>
+
+                  <a
+                    id="mailto-fallback-link"
+                    href="mailto:info@tzurix.com"
+                    class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-hairlineDark text-paper text-sm font-medium hover:bg-white/5 transition-colors"
+                  >
+                    Send via Email Client
+                  </a>
+
+                  <button
+                    type="button"
+                    id="send-another-btn"
+                    class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-hairlineDark text-neutral-300 hover:text-paper text-sm font-medium hover:bg-white/5 transition-colors cursor-pointer sm:ml-auto"
+                  >
+                    Send Another Message
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CLEAN MINIMAL FOOTER -->
+  <footer class="w-full border-t border-hairlineDark py-8 sm:py-10 bg-canvas">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <span class="text-xs font-semibold tracking-eyebrow uppercase text-paper">TZURIX</span>
+        <span class="text-neutral-600">•</span>
+        <span class="text-xs text-neutral-400">Early backing. Real solutions.</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-6 text-xs text-neutral-400">
+        <a href="mailto:info@tzurix.com" class="hover:text-paper transition-colors">
+          info@tzurix.com
+        </a>
+        <span>© <span id="current-year">2026</span> Tzurix</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * Tzurix Interactive Contact Flow & Google Sheets Webhook Controller
+     * Handles smooth scrolling to contact, focus management, phone/email/name/note validation,
+     * Google Apps Script webhook submission with graceful fallback, confirmation summary state,
+     * and clipboard copying.
+     */
+    (function () {
+      // Configure your Google Apps Script Web App URL here (leave empty '' until deployed)
+      const SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxHBx-1irP10NXx2p81yzNZD4YP0VH03sSpi_HklBND4A2rISIFGPcXHh2XDjJr9wSa/exec';
+      const WEBHOOK_TIMEOUT_MS = 9000;
+
+      // Set current year in footer safely
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const contactSection = document.getElementById('contact');
+      const form = document.getElementById('contact-form');
+      const confirmationView = document.getElementById('confirmation-view');
+      const submitBtn = document.getElementById('submit-contact-btn');
+
+      const toggleSheetSetupBtn = document.getElementById('toggle-sheet-setup-btn');
+      const sheetSetupPanel = document.getElementById('sheet-setup-panel');
+      const webhookStatusNote = document.getElementById('webhook-status-note');
+
+      const nameInput = document.getElementById('founder-name');
+      const emailInput = document.getElementById('founder-email');
+      const phoneInput = document.getElementById('founder-phone');
+      const messageInput = document.getElementById('project-note');
+      const noteCounter = document.getElementById('note-counter');
+
+      const nameError = document.getElementById('name-error');
+      const emailError = document.getElementById('email-error');
+      const phoneError = document.getElementById('phone-error');
+      const messageError = document.getElementById('message-error');
+      const formBannerError = document.getElementById('form-banner-error');
+
+      const contactTriggers = Array.from(document.querySelectorAll('[data-contact-trigger]'));
+
+      const confirmationEyebrow = document.getElementById('confirmation-eyebrow');
+      const confirmationHeading = document.getElementById('confirmation-heading');
+      const confirmationSubcopy = document.getElementById('confirmation-subcopy');
+
+      const summaryName = document.getElementById('summary-name');
+      const summaryEmail = document.getElementById('summary-email');
+      const summaryPhone = document.getElementById('summary-phone');
+      const summaryMessage = document.getElementById('summary-message');
+
+      const copySummaryBtn = document.getElementById('copy-summary-btn');
+      const copySummaryFeedback = document.getElementById('copy-summary-feedback');
+      const sendAnotherBtn = document.getElementById('send-another-btn');
+      const mailtoFallbackLink = document.getElementById('mailto-fallback-link');
+
+      let lastSubmissionData = null;
+      let isSubmitting = false;
+
+      // Display current webhook configuration state inside the setup guide
+      if (webhookStatusNote) {
+        const trimmedUrl = typeof SHEET_WEBHOOK_URL === 'string' ? SHEET_WEBHOOK_URL.trim() : '';
+        webhookStatusNote.textContent = trimmedUrl
+          ? 'Status: Webhook URL configured. Submissions will POST to your Google Sheet.'
+          : 'Status: No SHEET_WEBHOOK_URL set yet. Submissions currently show a local summary and email fallback.';
+      }
+
+      // Toggle inline Apps Script setup instructions
+      if (toggleSheetSetupBtn && sheetSetupPanel) {
+        toggleSheetSetupBtn.addEventListener('click', () => {
+          const isExpanded = toggleSheetSetupBtn.getAttribute('aria-expanded') === 'true';
+          toggleSheetSetupBtn.setAttribute('aria-expanded', String(!isExpanded));
+          sheetSetupPanel.classList.toggle('hidden', isExpanded);
+        });
+      }
+
+      /**
+       * Scrolls smoothly to the contact section and focuses the first relevant input
+       * if the form is currently active.
+       */
+      function scrollToContact(event) {
+        if (event) {
+          event.preventDefault();
+        }
+        if (!contactSection) return;
+
+        contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+        window.setTimeout(() => {
+          if (form && !form.classList.contains('hidden') && nameInput) {
+            nameInput.focus({ preventScroll: true });
+          }
+        }, 420);
+      }
+
+      contactTriggers.forEach((btn) => {
+        btn.addEventListener('click', scrollToContact);
+      });
+
+      /**
+       * Sets or clears a field-level validation message and aria-invalid state.
+       */
+      function setFieldError(inputEl, errorEl, message) {
+        if (!inputEl || !errorEl) return;
+        const hasError = Boolean(message);
+        inputEl.setAttribute('aria-invalid', hasError ? 'true' : 'false');
+        inputEl.classList.toggle('border-rose-400', hasError);
+        inputEl.classList.toggle('border-hairlineDark', !hasError);
+        errorEl.textContent = message || '';
+        errorEl.classList.toggle('hidden', !hasError);
+      }
+
+      function validateName() {
+        const value = nameInput ? nameInput.value.trim() : '';
+        if (!value) {
+          setFieldError(nameInput, nameError, 'Please enter your name.');
+          return false;
+        }
+        setFieldError(nameInput, nameError, '');
+        return true;
+      }
+
+      function validateEmail() {
+        const value = emailInput ? emailInput.value.trim() : '';
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        if (!value) {
+          setFieldError(emailInput, emailError, 'Please enter your email address.');
+          return false;
+        }
+        if (!emailRegex.test(value)) {
+          setFieldError(emailInput, emailError, 'Please enter a valid email address.');
+          return false;
+        }
+        setFieldError(emailInput, emailError, '');
+        return true;
+      }
+
+      function validatePhone() {
+        const value = phoneInput ? phoneInput.value.trim() : '';
+        if (!value) {
+          setFieldError(phoneInput, phoneError, '');
+          return true;
+        }
+        const digitsOnly = value.replace(/\D/g, '');
+        const validCharsRegex = /^[+\d().\-\s]+$/;
+        if (!validCharsRegex.test(value) || digitsOnly.length < 7 || digitsOnly.length > 15) {
+          setFieldError(phoneInput, phoneError, 'Please enter a valid phone number.');
+          return false;
+        }
+        setFieldError(phoneInput, phoneError, '');
+        return true;
+      }
+
+      function validateMessage() {
+        const value = messageInput ? messageInput.value.trim() : '';
+        if (!value) {
+          setFieldError(messageInput, messageError, 'Tell us a little about what you are working on.');
+          return false;
+        }
+        setFieldError(messageInput, messageError, '');
+        return true;
+      }
+
+      function updateCounter() {
+        if (!messageInput || !noteCounter) return;
+        const currentLength = messageInput.value.length;
+        const maxLength = messageInput.maxLength || 1200;
+        noteCounter.textContent = `${currentLength} / ${maxLength}`;
+      }
+
+      function formatSubmissionText(data) {
+        return [
+          'Tzurix Contact Submission',
+          `Name: ${data.name}`,
+          `Email: ${data.email}`,
+          `Phone: ${data.phone || 'Not provided'}`,
+          '',
+          'What You Are Working On:',
+          data.message,
+        ].join('\n');
+      }
+
+      function copyTextToClipboard(text, feedbackEl) {
+        if (!text) return;
+
+        const showCopied = () => {
+          if (feedbackEl) {
+            feedbackEl.textContent = 'Summary copied to clipboard.';
+            feedbackEl.classList.remove('hidden');
+          }
+        };
+
+        try {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(text).then(showCopied).catch(() => {
+              fallbackExecCopy(text);
+              showCopied();
+            });
+          } else {
+            fallbackExecCopy(text);
+            showCopied();
+          }
+        } catch (err) {
+          fallbackExecCopy(text);
+          showCopied();
+        }
+      }
+
+      function fallbackExecCopy(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+        } finally {
+          document.body.removeChild(textarea);
+        }
+      }
+
+      if (nameInput) nameInput.addEventListener('input', validateName);
+      if (emailInput) emailInput.addEventListener('input', validateEmail);
+      if (phoneInput) phoneInput.addEventListener('input', validatePhone);
+      if (messageInput) {
+        messageInput.addEventListener('input', () => {
+          updateCounter();
+          validateMessage();
+        });
+      }
+
+      /**
+       * Renders the confirmation summary state and reflects webhook/fallback status.
+       */
+      function showConfirmation(data, deliveryStatus) {
+        summaryName.textContent = data.name;
+        summaryEmail.textContent = data.email;
+        summaryPhone.textContent = data.phone ? data.phone : 'Not provided';
+        summaryMessage.textContent = data.message;
+
+        if (confirmationEyebrow && confirmationHeading && confirmationSubcopy) {
+          if (deliveryStatus === 'sent') {
+            confirmationEyebrow.textContent = 'LOGGED TO SHEET';
+            confirmationEyebrow.className = 'text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2';
+            confirmationHeading.textContent = 'We have your note.';
+            confirmationSubcopy.innerHTML =
+              'Your note has been recorded and shared with Tzurix. You can also reach out directly at <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">info@tzurix.com</a>.';
+          } else if (deliveryStatus === 'fallback') {
+            confirmationEyebrow.textContent = 'SUMMARY READY';
+            confirmationEyebrow.className = 'text-xs font-semibold tracking-eyebrow uppercase text-amber-300 mb-2';
+            confirmationHeading.textContent = 'We have your note locally.';
+            confirmationSubcopy.innerHTML =
+              'The spreadsheet webhook could not be reached right now (offline, CORS, or unconfigured endpoint). Copy your summary below or send directly to <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">info@tzurix.com</a>.';
+          } else {
+            confirmationEyebrow.textContent = 'SUMMARY READY';
+            confirmationEyebrow.className = 'text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2';
+            confirmationHeading.textContent = 'We have your note.';
+            confirmationSubcopy.innerHTML =
+              'No spreadsheet webhook is configured yet, so your note is ready to copy or send via email to <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">info@tzurix.com</a>.';
+          }
+        }
+
+        if (mailtoFallbackLink) {
+          const subject = encodeURIComponent(`Tzurix Note from ${data.name}`);
+          const body = encodeURIComponent(formatSubmissionText(data));
+          mailtoFallbackLink.href = `mailto:info@tzurix.com?subject=${subject}&body=${body}`;
+        }
+
+        form.classList.add('hidden');
+        confirmationView.classList.remove('hidden');
+        confirmationView.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      /**
+       * Sends form payload to a Google Apps Script webhook endpoint.
+       * Uses text/plain to avoid unnecessary CORS preflight issues with Apps Script web apps,
+       * while still catching network/timeout/HTTP errors cleanly.
+       */
+      async function postToSheetWebhook(payload) {
+        const endpoint = typeof SHEET_WEBHOOK_URL === 'string' ? SHEET_WEBHOOK_URL.trim() : '';
+        if (!endpoint) {
+          return 'unconfigured';
+        }
+
+        const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const timerId = controller
+          ? window.setTimeout(() => controller.abort(), WEBHOOK_TIMEOUT_MS)
+          : null;
+
+        try {
+          const response = await fetch(endpoint, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'text/plain;charset=utf-8',
+            },
+            body: JSON.stringify(payload),
+            signal: controller ? controller.signal : undefined,
+          });
+
+          if (!response.ok) {
+            throw new Error(`Webhook responded with status ${response.status}`);
+          }
+
+          return 'sent';
+        } catch (err) {
+          // If offline, timed out, or blocked by CORS/network, fall back gracefully to summary & mailto
+          return 'fallback';
+        } finally {
+          if (timerId !== null) {
+            window.clearTimeout(timerId);
+          }
+        }
+      }
+
+      // Handle form submission
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (isSubmitting) return;
+
+        const isNameValid = validateName();
+        const isEmailValid = validateEmail();
+        const isPhoneValid = validatePhone();
+        const isMessageValid = validateMessage();
+
+        if (!isNameValid || !isEmailValid || !isPhoneValid || !isMessageValid) {
+          if (formBannerError) {
+            formBannerError.textContent = 'Please check the highlighted fields above before sending.';
+            formBannerError.classList.remove('hidden');
+          }
+          const firstInvalid = form.querySelector('[aria-invalid="true"]');
+          if (firstInvalid) {
+            firstInvalid.focus();
+          }
+          return;
+        }
+
+        if (formBannerError) {
+          formBannerError.classList.add('hidden');
+        }
+
+        const submissionPayload = {
+          timestamp: new Date().toISOString(),
+          name: nameInput.value.trim(),
+          email: emailInput.value.trim(),
+          phone: phoneInput.value.trim(),
+          message: messageInput.value.trim(),
+          source: 'tzurix-web',
+        };
+
+        lastSubmissionData = {
+          name: submissionPayload.name,
+          email: submissionPayload.email,
+          phone: submissionPayload.phone,
+          message: submissionPayload.message,
+        };
+
+        isSubmitting = true;
+        const originalBtnText = submitBtn ? submitBtn.textContent : 'Get in Touch';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+        }
+
+        const deliveryStatus = await postToSheetWebhook(submissionPayload);
+
+        isSubmitting = false;
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+
+        showConfirmation(lastSubmissionData, deliveryStatus);
+      });
+
+      // Copy summary button
+      if (copySummaryBtn) {
+        copySummaryBtn.addEventListener('click', () => {
+          if (!lastSubmissionData) return;
+          copyTextToClipboard(formatSubmissionText(lastSubmissionData), copySummaryFeedback);
+        });
+      }
+
+      // Reset to send another message
+      if (sendAnotherBtn) {
+        sendAnotherBtn.addEventListener('click', () => {
+          form.reset();
+          setFieldError(nameInput, nameError, '');
+          setFieldError(emailInput, emailError, '');
+          setFieldError(phoneInput, phoneError, '');
+          setFieldError(messageInput, messageError, '');
+          if (formBannerError) formBannerError.classList.add('hidden');
+          if (copySummaryFeedback) copySummaryFeedback.classList.add('hidden');
+          updateCounter();
+
+          confirmationView.classList.add('hidden');
+          form.classList.remove('hidden');
+          nameInput.focus();
+        });
+      }
+
+      // Initialize counter on load
+      updateCounter();
+    })();
+  </script>
+</body>
+</html>
