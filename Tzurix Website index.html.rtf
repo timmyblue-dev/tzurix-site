@@ -1,0 +1,889 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2759
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red255\green255\blue254;\red251\green0\blue7;
+\red0\green0\blue0;\red42\green42\blue42;\red107\green0\blue1;\red0\green0\blue255;\red144\green1\blue18;
+\red15\green112\blue1;\red9\green60\blue148;\red19\green118\blue70;\red14\green110\blue109;}
+{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c100000\c100000\c99608;\cssrgb\c100000\c0\c0;
+\cssrgb\c0\c0\c0;\cssrgb\c21961\c21961\c21961;\cssrgb\c50196\c0\c0;\cssrgb\c0\c0\c100000;\cssrgb\c63922\c8235\c8235;
+\cssrgb\c0\c50196\c0;\cssrgb\c1569\c31765\c64706;\cssrgb\c3529\c52549\c34510;\cssrgb\c0\c50196\c50196;}
+\margl1440\margr1440\vieww28600\viewh14980\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 html\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "en"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "scroll-smooth"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3   \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf8 \strokec8 "UTF-8"\cf0 \strokec5  \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "viewport"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "width=device-width, initial-scale=1.0"\cf0 \strokec5  \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \strokec5 TZURIX \'97 Early backing. Real solutions.\cf6 \strokec6 </\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "preconnect"\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.googleapis.com"\cf0 \strokec5  \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "preconnect"\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.gstatic.com"\cf0 \strokec5  \cf4 \strokec4 crossorigin\cf0 \strokec5  \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "stylesheet"\cf0 \strokec5  \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     tailwind.config = \{\cb1 \
+\cb3       theme: \{\cb1 \
+\cb3         extend: \{\cb1 \
+\cb3           fontFamily: \{\cb1 \
+\cb3             sans: [\cf9 \strokec9 'Inter'\cf0 \strokec5 , \cf9 \strokec9 '-apple-system'\cf0 \strokec5 , \cf9 \strokec9 'BlinkMacSystemFont'\cf0 \strokec5 , \cf9 \strokec9 'sans-serif'\cf0 \strokec5 ],\cb1 \
+\cb3           \},\cb1 \
+\cb3           colors: \{\cb1 \
+\cb3             canvas: \cf9 \strokec9 '#0A0A0A'\cf0 \strokec5 ,\cb1 \
+\cb3             surface: \cf9 \strokec9 '#111111'\cf0 \strokec5 ,\cb1 \
+\cb3             paper: \cf9 \strokec9 '#F7F6F2'\cf0 \strokec5 ,\cb1 \
+\cb3             ink: \cf9 \strokec9 '#0A0A0A'\cf0 \strokec5 ,\cb1 \
+\cb3             muted: \cf9 \strokec9 '#6B6B66'\cf0 \strokec5 ,\cb1 \
+\cb3             hairlineDark: \cf9 \strokec9 'rgba(255, 255, 255, 0.14)'\cf0 \strokec5 ,\cb1 \
+\cb3             hairlineLight: \cf9 \strokec9 'rgba(10, 10, 10, 0.14)'\cf0 \strokec5 ,\cb1 \
+\cb3           \},\cb1 \
+\cb3           letterSpacing: \{\cb1 \
+\cb3             tighterDisplay: \cf9 \strokec9 '-0.045em'\cf0 \strokec5 ,\cb1 \
+\cb3             tightHeading: \cf9 \strokec9 '-0.03em'\cf0 \strokec5 ,\cb1 \
+\cb3             eyebrow: \cf9 \strokec9 '0.2em'\cf0 \strokec5 ,\cb1 \
+\cb3           \},\cb1 \
+\cb3         \},\cb1 \
+\cb3       \},\cb1 \
+\cb3     \};\cb1 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf10 \strokec10 /* Base editorial styling and smooth transitions */\cf0 \cb1 \strokec5 \
+\cb3     \cf7 \strokec7 body\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-family:\cf0 \strokec5  \cf9 \strokec9 'Inter'\cf0 \strokec5 , \cf11 \strokec11 -apple-system\cf0 \strokec5 , \cf11 \strokec11 BlinkMacSystemFont\cf0 \strokec5 , \cf11 \strokec11 sans-serif\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf11 \strokec11 #0A0A0A\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf11 \strokec11 #F7F6F2\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 -webkit-font-smoothing:\cf0 \strokec5  \cf11 \strokec11 antialiased\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 -moz-osx-font-smoothing:\cf0 \strokec5  \cf11 \strokec11 grayscale\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf10 \strokec10 /* Subtle entrance animation for above-the-fold elements */\cf0 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 @keyframes\cf0 \strokec5  \cf11 \strokec11 fadeUp\cf0 \strokec5  \{\cb1 \
+\cb3       \cf11 \strokec11 from\cf0 \strokec5  \{\cb1 \
+\cb3         \cf4 \strokec4 opacity:\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5 ;\cb1 \
+\cb3         \cf4 \strokec4 transform:\cf0 \strokec5  \cf11 \strokec11 translateY(\cf12 \strokec12 14px\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\cb3       \cf11 \strokec11 to\cf0 \strokec5  \{\cb1 \
+\cb3         \cf4 \strokec4 opacity:\cf0 \strokec5  \cf12 \strokec12 1\cf0 \strokec5 ;\cb1 \
+\cb3         \cf4 \strokec4 transform:\cf0 \strokec5  \cf11 \strokec11 translateY(\cf12 \strokec12 0\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .animate-fade-up\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 animation:\cf0 \strokec5  \cf11 \strokec11 fadeUp\cf0 \strokec5  \cf12 \strokec12 0.65s\cf0 \strokec5  \cf11 \strokec11 cubic-bezier(\cf12 \strokec12 0.16\cf0 \strokec5 , \cf12 \strokec12 1\cf0 \strokec5 , \cf12 \strokec12 0.3\cf0 \strokec5 , \cf12 \strokec12 1\cf11 \strokec11 )\cf0 \strokec5  \cf11 \strokec11 forwards\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .delay-1\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 animation-delay:\cf0 \strokec5  \cf12 \strokec12 0.08s\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .delay-2\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 animation-delay:\cf0 \strokec5  \cf12 \strokec12 0.16s\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .delay-3\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 animation-delay:\cf0 \strokec5  \cf12 \strokec12 0.24s\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf10 \strokec10 /* Custom subtle scrollbar */\cf0 \cb1 \strokec5 \
+\cb3     \cf7 \strokec7 ::-webkit-scrollbar\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 width:\cf0 \strokec5  \cf12 \strokec12 8px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\cb3     \cf7 \strokec7 ::-webkit-scrollbar-track\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background:\cf0 \strokec5  \cf11 \strokec11 #0A0A0A\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\cb3     \cf7 \strokec7 ::-webkit-scrollbar-thumb\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background:\cf0 \strokec5  \cf11 \strokec11 #262626\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf12 \strokec12 4px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\cb3     \cf7 \strokec7 ::-webkit-scrollbar-thumb:hover\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background:\cf0 \strokec5  \cf11 \strokec11 #3F3F3F\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 body\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-canvas text-paper selection:bg-paper selection:text-canvas overflow-x-hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3   \cf10 \strokec10 <!-- Minimal Top Navigation Bar -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 header\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full border-b border-hairlineDark"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \cb1 \strokec5 \
+\cb3         \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#top"\cf0 \cb1 \strokec5 \
+\cb3         \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm font-semibold tracking-eyebrow uppercase text-paper hover:opacity-75 transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-paper rounded-sm py-1"\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         TZURIX\cb1 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 nav\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Primary Navigation"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex items-center gap-6 sm:gap-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \cb1 \strokec5 \
+\cb3           \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#about"\cf0 \cb1 \strokec5 \
+\cb3           \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-neutral-400 hover:text-paper transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-paper rounded-sm py-1"\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           About\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \cb1 \strokec5 \
+\cb3           \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#contact"\cf0 \cb1 \strokec5 \
+\cb3           \cf4 \strokec4 data-contact-trigger\cf0 \cb1 \strokec5 \
+\cb3           \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm font-medium text-paper hover:opacity-75 transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-paper rounded-sm py-1"\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           Get in Touch\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 nav\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 header\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 main\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "top"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf10 \strokec10 <!-- HERO SECTION (High-Contrast Dark Editorial) -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "hero-heading"\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full border-b border-hairlineDark py-20 sm:py-28 lg:py-36"\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-6xl mx-auto px-5 sm:px-8 lg:px-12"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-4xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf10 \strokec10 <!-- Eyebrow -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "opacity-0 animate-fade-up text-xs sm:text-sm font-semibold tracking-eyebrow uppercase text-neutral-400 mb-6 sm:mb-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             TZURIX\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf10 \strokec10 <!-- Headline -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "hero-heading"\cf0 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "opacity-0 animate-fade-up delay-1 text-5xl sm:text-7xl lg:text-8xl font-semibold tracking-tighterDisplay leading-[1.02] text-paper mb-7 sm:mb-9"\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Early backing. Real solutions.\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf10 \strokec10 <!-- Subheadline -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "opacity-0 animate-fade-up delay-2 text-lg sm:text-xl lg:text-2xl text-neutral-300 leading-relaxed max-w-2xl mb-10 sm:mb-12 font-normal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Micro-venture capital, hands-on support, and practical solutions for founders building real businesses from the ground up.\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf10 \strokec10 <!-- Hero CTAs -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "opacity-0 animate-fade-up delay-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 data-contact-trigger\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center justify-center px-6 py-4 rounded-md bg-paper text-canvas text-sm sm:text-base font-medium hover:bg-neutral-200 active:scale-[0.99] transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas focus-visible:ring-paper"\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Start a Conversation\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 data-contact-trigger\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center justify-center px-6 py-4 rounded-md border border-hairlineDark bg-transparent text-paper text-sm sm:text-base font-medium hover:bg-white/5 active:scale-[0.99] transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas focus-visible:ring-paper"\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Get in Touch\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf10 \strokec10 <!-- ABOUT / WHAT WE ARE SECTION (Crisp Light Paper Contrast) -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "about"\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "about-heading"\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full bg-paper text-ink border-b border-hairlineLight py-20 sm:py-28 lg:py-32"\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-6xl mx-auto px-5 sm:px-8 lg:px-12"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs font-semibold tracking-eyebrow uppercase text-muted pt-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               WHAT WE ARE\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-8 max-w-3xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "about-heading"\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tightHeading leading-[1.1] text-ink mb-6 sm:mb-8"\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Micro-VC without the red tape.\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-lg sm:text-xl leading-relaxed text-neutral-800 font-normal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Tzurix is a micro-venture firm backing early founders when momentum is still being earned. We bring early capital, hands-on support, and practical solutions\'97skipping the corporate runaround so you can move faster and build something that lasts.\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf10 \strokec10 <!-- CONTACT / CALL TO ACTION & INTERACTIVE CONTACT FLOW -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "contact"\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "contact-heading"\cf0 \cb1 \strokec5 \
+\cb3       \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full bg-canvas text-paper py-20 sm:py-28 lg:py-36"\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-6xl mx-auto px-5 sm:px-8 lg:px-12"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf10 \strokec10 <!-- Left Column: Heading, Subcopy & Direct Email -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs font-semibold tracking-eyebrow uppercase text-neutral-400 mb-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               CONTACT\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "contact-heading"\cf0 \cb1 \strokec5 \
+\cb3               \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-4xl sm:text-5xl font-semibold tracking-tightHeading leading-[1.06] text-paper mb-4"\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Ready to build?\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-lg sm:text-xl text-neutral-300 leading-relaxed mb-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Tell us what you\'92re working on.\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 <!-- Direct Email Box -->\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "border-t border-hairlineDark pt-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs uppercase tracking-wider text-neutral-400 mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Prefer direct email?\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \cb1 \strokec5 \
+\cb3                 \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:info@tzurix.com"\cf0 \cb1 \strokec5 \
+\cb3                 \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-sm sm:text-base font-medium text-paper underline underline-offset-4 decoration-neutral-600 hover:decoration-paper transition-colors"\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 info@tzurix.com\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf10 \strokec10 <!-- Right Column: Interactive Contact Form & Confirmation State -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-7"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "rounded-lg border border-hairlineDark bg-surface p-6 sm:p-8 lg:p-10"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf10 \strokec10 <!-- FORM VIEW -->\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 form\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "contact-form"\cf0 \strokec5  \cf4 \strokec4 novalidate\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "space-y-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Name & Email Row -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 sm:grid-cols-2 gap-5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "founder-name"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs font-medium uppercase tracking-wider text-neutral-300 mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       Name \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-500"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "text"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "founder-name"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "name"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 autocomplete\cf6 \strokec6 =\cf8 \strokec8 "name"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "Your name"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors"\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "name-error"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mt-1.5 text-xs text-rose-400 hidden"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "alert"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "founder-email"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs font-medium uppercase tracking-wider text-neutral-300 mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       Email \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-500"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "email"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "founder-email"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "email"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 autocomplete\cf6 \strokec6 =\cf8 \strokec8 "email"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "you@company.com"\cf0 \cb1 \strokec5 \
+\cb3                       \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors"\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "email-error"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mt-1.5 text-xs text-rose-400 hidden"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "alert"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Phone Number Field -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "founder-phone"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs font-medium uppercase tracking-wider text-neutral-300 mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Phone Number \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-500 normal-case tracking-normal"\cf6 \strokec6 >\cf0 \strokec5 (optional)\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "tel"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "founder-phone"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "phone"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 autocomplete\cf6 \strokec6 =\cf8 \strokec8 "tel"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "(555) 123-4567"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 />\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "phone-error"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mt-1.5 text-xs text-rose-400 hidden"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "alert"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- What They're Working On -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex items-center justify-between mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "project-note"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs font-medium uppercase tracking-wider text-neutral-300"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       What You\'92re Working On \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-500"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "note-counter"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs text-neutral-500"\cf6 \strokec6 >\cf0 \strokec5 0 / 1200\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 textarea\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "project-note"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "message"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 rows\cf6 \strokec6 =\cf8 \strokec8 "4"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 maxlength\cf6 \strokec6 =\cf8 \strokec8 "1200"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "Share a quick note on what you're building, where things stand, or what you'd like to talk through..."\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full rounded-md bg-canvas border border-hairlineDark px-4 py-3 text-sm sm:text-base text-paper placeholder-neutral-500 focus:outline-none focus:border-paper transition-colors resize-y min-h-[112px]"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 ></\cf7 \strokec7 textarea\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "message-error"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mt-1.5 text-xs text-rose-400 hidden"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "alert"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Form Error Banner (if needed) -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "form-banner-error"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "hidden rounded-md border border-rose-500/40 bg-rose-950/30 px-4 py-3 text-xs sm:text-sm text-rose-200"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "alert"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   Please check the highlighted fields above before sending.\cb1 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Primary Submit Button -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pt-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "submit"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "submit-contact-btn"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center justify-center px-6 py-3.5 rounded-md bg-paper text-canvas text-sm sm:text-base font-medium hover:bg-neutral-200 active:scale-[0.99] transition-all cursor-pointer focus:outline-none focus:visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-surface focus-visible:ring-paper disabled:opacity-60 disabled:cursor-not-allowed"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Get in Touch\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:info@tzurix.com"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-neutral-400 hover:text-paper transition-colors"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Email info@tzurix.com directly\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Inline Spreadsheet Setup Note (Collapsible) -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "border-t border-hairlineDark pt-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "toggle-sheet-setup-btn"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 aria-expanded\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "sheet-setup-panel"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs text-neutral-400 hover:text-paper underline underline-offset-4 decoration-neutral-600 hover:decoration-paper transition-colors cursor-pointer"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Google Sheet setup &amp; Apps Script guide\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "sheet-setup-panel"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "hidden mt-3 rounded-md bg-canvas border border-hairlineDark p-4 text-xs text-neutral-300 space-y-2.5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-medium text-paper"\cf6 \strokec6 >\cf0 \strokec5 Connect this form to a Google Sheet:\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 ol\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "list-decimal list-inside space-y-1 text-neutral-300 leading-relaxed"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \strokec5 Open your Google Sheet and go to \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 Extensions &rarr; Apps Script\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 .\cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \strokec5 Add a \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 doPost(e)\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  function that parses \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 e.postData.contents\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  and appends \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 timestamp\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 , \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 name\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 , \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 email\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 , \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 phone\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 , and \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 message\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 .\cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \strokec5 Deploy as a \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 Web app\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  with access set to \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 Anyone\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 , then paste the web app URL into \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 SHEET_WEBHOOK_URL\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  inside the script tag of \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper"\cf6 \strokec6 >\cf0 \strokec5 index.html\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 .\cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 ol\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "webhook-status-note"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-400 pt-1"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 form\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3               \cf10 \strokec10 <!-- CONFIRMATION / SUMMARY VIEW (Hidden until valid submit) -->\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "confirmation-view"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "hidden space-y-6"\cf0 \strokec5  \cf4 \strokec4 aria-live\cf6 \strokec6 =\cf8 \strokec8 "polite"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "border-b border-hairlineDark pb-5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "confirmation-eyebrow"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     NOTE RECEIVED\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "confirmation-heading"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-2xl sm:text-3xl font-semibold tracking-tightHeading text-paper"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     We have your note.\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "confirmation-subcopy"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-sm sm:text-base text-neutral-300 mt-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Here is a summary of what you shared with Tzurix. You can also reach out directly at\{' '\}\cb1 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:info@tzurix.com"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper underline underline-offset-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       info@tzurix.com\cb1 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \strokec5 .\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Summary Card -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "rounded-md bg-canvas border border-hairlineDark p-5 space-y-4 text-sm"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 sm:grid-cols-2 gap-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs uppercase tracking-wider text-neutral-400 mb-1"\cf6 \strokec6 >\cf0 \strokec5 Name\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "summary-name"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper font-medium break-words"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs uppercase tracking-wider text-neutral-400 mb-1"\cf6 \strokec6 >\cf0 \strokec5 Email\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                       \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "summary-email"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper font-medium break-all"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs uppercase tracking-wider text-neutral-400 mb-1"\cf6 \strokec6 >\cf0 \strokec5 Phone Number\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "summary-phone"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-paper font-medium break-words"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs uppercase tracking-wider text-neutral-400 mb-1"\cf6 \strokec6 >\cf0 \strokec5 What You\'92re Working On\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "summary-message"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-200 whitespace-pre-line leading-relaxed break-words"\cf6 \strokec6 ></\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Copy Feedback -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "copy-summary-feedback"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs text-emerald-400 hidden"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "status"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   Summary copied to clipboard.\cb1 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Confirmation Actions -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "copy-summary-btn"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center justify-center px-5 py-3 rounded-md bg-paper text-canvas text-sm font-medium hover:bg-neutral-200 transition-colors cursor-pointer"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Copy Details\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "mailto-fallback-link"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:info@tzurix.com"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center justify-center px-5 py-3 rounded-md border border-hairlineDark text-paper text-sm font-medium hover:bg-white/5 transition-colors"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Send via Email Client\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "send-another-btn"\cf0 \cb1 \strokec5 \
+\cb3                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center justify-center px-5 py-3 rounded-md border border-hairlineDark text-neutral-300 hover:text-paper text-sm font-medium hover:bg-white/5 transition-colors cursor-pointer sm:ml-auto"\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     Send Another Message\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 main\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf10 \strokec10 <!-- CLEAN MINIMAL FOOTER -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 footer\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full border-t border-hairlineDark py-8 sm:py-10 bg-canvas"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex items-center gap-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs font-semibold tracking-eyebrow uppercase text-paper"\cf6 \strokec6 >\cf0 \strokec5 TZURIX\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-neutral-600"\cf6 \strokec6 >\cf0 \strokec5 \'95\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs text-neutral-400"\cf6 \strokec6 >\cf0 \strokec5 Early backing. Real solutions.\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-wrap items-center gap-6 text-xs text-neutral-400"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:info@tzurix.com"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "hover:text-paper transition-colors"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           info@tzurix.com\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \'a9 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "current-year"\cf6 \strokec6 >\cf0 \strokec5 2026\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  Tzurix\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 footer\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf10 \strokec10 /**\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf10 \cb3 \strokec10      * Tzurix Interactive Contact Flow & Google Sheets Webhook Controller\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10      * Handles smooth scrolling to contact, focus management, phone/email/name/note validation,\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10      * Google Apps Script webhook submission with graceful fallback, confirmation summary state,\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10      * and clipboard copying.\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10      */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     (\cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3       \cf10 \strokec10 // Configure your Google Apps Script Web App URL here (leave empty '' until deployed)\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  \cf13 \strokec13 SHEET_WEBHOOK_URL\cf0 \strokec5  = \cf9 \strokec9 'https://script.google.com/macros/s/AKfycbxHBx-1irP10NXx2p81yzNZD4YP0VH03sSpi_HklBND4A2rISIFGPcXHh2XDjJr9wSa/exec'\cf0 \strokec5 ;\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  \cf13 \strokec13 WEBHOOK_TIMEOUT_MS\cf0 \strokec5  = \cf12 \strokec12 9000\cf0 \strokec5 ;\cb1 \
+\
+\cb3       \cf10 \strokec10 // Set current year in footer safely\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  yearEl = document.getElementById(\cf9 \strokec9 'current-year'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (yearEl) \{\cb1 \
+\cb3         yearEl.textContent = \cf13 \strokec13 String\cf0 \strokec5 (\cf8 \strokec8 new\cf0 \strokec5  \cf13 \strokec13 Date\cf0 \strokec5 ().getFullYear());\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  contactSection = document.getElementById(\cf9 \strokec9 'contact'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  form = document.getElementById(\cf9 \strokec9 'contact-form'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  confirmationView = document.getElementById(\cf9 \strokec9 'confirmation-view'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  submitBtn = document.getElementById(\cf9 \strokec9 'submit-contact-btn'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  toggleSheetSetupBtn = document.getElementById(\cf9 \strokec9 'toggle-sheet-setup-btn'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  sheetSetupPanel = document.getElementById(\cf9 \strokec9 'sheet-setup-panel'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  webhookStatusNote = document.getElementById(\cf9 \strokec9 'webhook-status-note'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  nameInput = document.getElementById(\cf9 \strokec9 'founder-name'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  emailInput = document.getElementById(\cf9 \strokec9 'founder-email'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  phoneInput = document.getElementById(\cf9 \strokec9 'founder-phone'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  messageInput = document.getElementById(\cf9 \strokec9 'project-note'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  noteCounter = document.getElementById(\cf9 \strokec9 'note-counter'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  nameError = document.getElementById(\cf9 \strokec9 'name-error'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  emailError = document.getElementById(\cf9 \strokec9 'email-error'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  phoneError = document.getElementById(\cf9 \strokec9 'phone-error'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  messageError = document.getElementById(\cf9 \strokec9 'message-error'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  formBannerError = document.getElementById(\cf9 \strokec9 'form-banner-error'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  contactTriggers = \cf13 \strokec13 Array\cf0 \strokec5 .\cf8 \strokec8 from\cf0 \strokec5 (document.querySelectorAll(\cf9 \strokec9 '[data-contact-trigger]'\cf0 \strokec5 ));\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  confirmationEyebrow = document.getElementById(\cf9 \strokec9 'confirmation-eyebrow'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  confirmationHeading = document.getElementById(\cf9 \strokec9 'confirmation-heading'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  confirmationSubcopy = document.getElementById(\cf9 \strokec9 'confirmation-subcopy'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  summaryName = document.getElementById(\cf9 \strokec9 'summary-name'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  summaryEmail = document.getElementById(\cf9 \strokec9 'summary-email'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  summaryPhone = document.getElementById(\cf9 \strokec9 'summary-phone'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  summaryMessage = document.getElementById(\cf9 \strokec9 'summary-message'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  copySummaryBtn = document.getElementById(\cf9 \strokec9 'copy-summary-btn'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  copySummaryFeedback = document.getElementById(\cf9 \strokec9 'copy-summary-feedback'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  sendAnotherBtn = document.getElementById(\cf9 \strokec9 'send-another-btn'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  mailtoFallbackLink = document.getElementById(\cf9 \strokec9 'mailto-fallback-link'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 let\cf0 \strokec5  lastSubmissionData = \cf8 \strokec8 null\cf0 \strokec5 ;\cb1 \
+\cb3       \cf8 \strokec8 let\cf0 \strokec5  isSubmitting = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\
+\cb3       \cf10 \strokec10 // Display current webhook configuration state inside the setup guide\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (webhookStatusNote) \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  trimmedUrl = \cf8 \strokec8 typeof\cf0 \strokec5  \cf13 \strokec13 SHEET_WEBHOOK_URL\cf0 \strokec5  === \cf9 \strokec9 'string'\cf0 \strokec5  ? \cf13 \strokec13 SHEET_WEBHOOK_URL\cf0 \strokec5 .trim() : \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         webhookStatusNote.textContent = trimmedUrl\cb1 \
+\cb3           ? \cf9 \strokec9 'Status: Webhook URL configured. Submissions will POST to your Google Sheet.'\cf0 \cb1 \strokec5 \
+\cb3           : \cf9 \strokec9 'Status: No SHEET_WEBHOOK_URL set yet. Submissions currently show a local summary and email fallback.'\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 // Toggle inline Apps Script setup instructions\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (toggleSheetSetupBtn && sheetSetupPanel) \{\cb1 \
+\cb3         toggleSheetSetupBtn.addEventListener(\cf9 \strokec9 'click'\cf0 \strokec5 , () => \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  isExpanded = toggleSheetSetupBtn.getAttribute(\cf9 \strokec9 'aria-expanded'\cf0 \strokec5 ) === \cf9 \strokec9 'true'\cf0 \strokec5 ;\cb1 \
+\cb3           toggleSheetSetupBtn.setAttribute(\cf9 \strokec9 'aria-expanded'\cf0 \strokec5 , \cf13 \strokec13 String\cf0 \strokec5 (!isExpanded));\cb1 \
+\cb3           sheetSetupPanel.classList.toggle(\cf9 \strokec9 'hidden'\cf0 \strokec5 , isExpanded);\cb1 \
+\cb3         \});\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 /**\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf10 \cb3 \strokec10        * Scrolls smoothly to the contact section and focuses the first relevant input\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        * if the form is currently active.\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3       \cf8 \strokec8 function\cf0 \strokec5  scrollToContact(event) \{\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (event) \{\cb1 \
+\cb3           event.preventDefault();\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!contactSection) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\
+\cb3         contactSection.scrollIntoView(\{ behavior: \cf9 \strokec9 'smooth'\cf0 \strokec5 , block: \cf9 \strokec9 'start'\cf0 \strokec5  \});\cb1 \
+\
+\cb3         window.setTimeout(() => \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (form && !form.classList.contains(\cf9 \strokec9 'hidden'\cf0 \strokec5 ) && nameInput) \{\cb1 \
+\cb3             nameInput.focus(\{ preventScroll: \cf8 \strokec8 true\cf0 \strokec5  \});\cb1 \
+\cb3           \}\cb1 \
+\cb3         \}, \cf12 \strokec12 420\cf0 \strokec5 );\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       contactTriggers.forEach((btn) => \{\cb1 \
+\cb3         btn.addEventListener(\cf9 \strokec9 'click'\cf0 \strokec5 , scrollToContact);\cb1 \
+\cb3       \});\cb1 \
+\
+\cb3       \cf10 \strokec10 /**\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf10 \cb3 \strokec10        * Sets or clears a field-level validation message and aria-invalid state.\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3       \cf8 \strokec8 function\cf0 \strokec5  setFieldError(inputEl, errorEl, message) \{\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!inputEl || !errorEl) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  hasError = \cf13 \strokec13 Boolean\cf0 \strokec5 (message);\cb1 \
+\cb3         inputEl.setAttribute(\cf9 \strokec9 'aria-invalid'\cf0 \strokec5 , hasError ? \cf9 \strokec9 'true'\cf0 \strokec5  : \cf9 \strokec9 'false'\cf0 \strokec5 );\cb1 \
+\cb3         inputEl.classList.toggle(\cf9 \strokec9 'border-rose-400'\cf0 \strokec5 , hasError);\cb1 \
+\cb3         inputEl.classList.toggle(\cf9 \strokec9 'border-hairlineDark'\cf0 \strokec5 , !hasError);\cb1 \
+\cb3         errorEl.textContent = message || \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         errorEl.classList.toggle(\cf9 \strokec9 'hidden'\cf0 \strokec5 , !hasError);\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  validateName() \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  value = nameInput ? nameInput.value.trim() : \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!value) \{\cb1 \
+\cb3           setFieldError(nameInput, nameError, \cf9 \strokec9 'Please enter your name.'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         setFieldError(nameInput, nameError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3         \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  validateEmail() \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  value = emailInput ? emailInput.value.trim() : \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  emailRegex = \cf7 \strokec7 /^[^\\s@]+@[^\\s@]+\\.[^\\s@]\{2,\}$/\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!value) \{\cb1 \
+\cb3           setFieldError(emailInput, emailError, \cf9 \strokec9 'Please enter your email address.'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!emailRegex.test(value)) \{\cb1 \
+\cb3           setFieldError(emailInput, emailError, \cf9 \strokec9 'Please enter a valid email address.'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         setFieldError(emailInput, emailError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3         \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  validatePhone() \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  value = phoneInput ? phoneInput.value.trim() : \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!value) \{\cb1 \
+\cb3           setFieldError(phoneInput, phoneError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  digitsOnly = value.replace(\cf7 \strokec7 /\\D/\cf8 \strokec8 g\cf0 \strokec5 , \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  validCharsRegex = \cf7 \strokec7 /^[+\\d().\\-\\s]+$/\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!validCharsRegex.test(value) || digitsOnly.length < \cf12 \strokec12 7\cf0 \strokec5  || digitsOnly.length > \cf12 \strokec12 15\cf0 \strokec5 ) \{\cb1 \
+\cb3           setFieldError(phoneInput, phoneError, \cf9 \strokec9 'Please enter a valid phone number.'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         setFieldError(phoneInput, phoneError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3         \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  validateMessage() \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  value = messageInput ? messageInput.value.trim() : \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!value) \{\cb1 \
+\cb3           setFieldError(messageInput, messageError, \cf9 \strokec9 'Tell us a little about what you are working on.'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         setFieldError(messageInput, messageError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3         \cf8 \strokec8 return\cf0 \strokec5  \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  updateCounter() \{\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!messageInput || !noteCounter) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  currentLength = messageInput.value.length;\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  maxLength = messageInput.maxLength || \cf12 \strokec12 1200\cf0 \strokec5 ;\cb1 \
+\cb3         noteCounter.textContent = \cf9 \strokec9 `\cf0 \strokec5 $\{currentLength\}\cf9 \strokec9  / \cf0 \strokec5 $\{maxLength\}\cf9 \strokec9 `\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  formatSubmissionText(data) \{\cb1 \
+\cb3         \cf8 \strokec8 return\cf0 \strokec5  [\cb1 \
+\cb3           \cf9 \strokec9 'Tzurix Contact Submission'\cf0 \strokec5 ,\cb1 \
+\cb3           \cf9 \strokec9 `Name: \cf0 \strokec5 $\{data.name\}\cf9 \strokec9 `\cf0 \strokec5 ,\cb1 \
+\cb3           \cf9 \strokec9 `Email: \cf0 \strokec5 $\{data.email\}\cf9 \strokec9 `\cf0 \strokec5 ,\cb1 \
+\cb3           \cf9 \strokec9 `Phone: \cf0 \strokec5 $\{data.phone || \cf9 \strokec9 'Not provided'\cf0 \strokec5 \}\cf9 \strokec9 `\cf0 \strokec5 ,\cb1 \
+\cb3           \cf9 \strokec9 ''\cf0 \strokec5 ,\cb1 \
+\cb3           \cf9 \strokec9 'What You Are Working On:'\cf0 \strokec5 ,\cb1 \
+\cb3           data.message,\cb1 \
+\cb3         ].join(\cf9 \strokec9 '\\n'\cf0 \strokec5 );\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  copyTextToClipboard(text, feedbackEl) \{\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!text) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  showCopied = () => \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (feedbackEl) \{\cb1 \
+\cb3             feedbackEl.textContent = \cf9 \strokec9 'Summary copied to clipboard.'\cf0 \strokec5 ;\cb1 \
+\cb3             feedbackEl.classList.remove(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3           \}\cb1 \
+\cb3         \};\cb1 \
+\
+\cb3         \cf8 \strokec8 try\cf0 \strokec5  \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (navigator.clipboard && \cf8 \strokec8 typeof\cf0 \strokec5  navigator.clipboard.writeText === \cf9 \strokec9 'function'\cf0 \strokec5 ) \{\cb1 \
+\cb3             navigator.clipboard.writeText(text).then(showCopied).\cf8 \strokec8 catch\cf0 \strokec5 (() => \{\cb1 \
+\cb3               fallbackExecCopy(text);\cb1 \
+\cb3               showCopied();\cb1 \
+\cb3             \});\cb1 \
+\cb3           \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
+\cb3             fallbackExecCopy(text);\cb1 \
+\cb3             showCopied();\cb1 \
+\cb3           \}\cb1 \
+\cb3         \} \cf8 \strokec8 catch\cf0 \strokec5  (err) \{\cb1 \
+\cb3           fallbackExecCopy(text);\cb1 \
+\cb3           showCopied();\cb1 \
+\cb3         \}\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  fallbackExecCopy(text) \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  textarea = document.createElement(\cf9 \strokec9 'textarea'\cf0 \strokec5 );\cb1 \
+\cb3         textarea.value = text;\cb1 \
+\cb3         textarea.setAttribute(\cf9 \strokec9 'readonly'\cf0 \strokec5 , \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3         textarea.style.position = \cf9 \strokec9 'fixed'\cf0 \strokec5 ;\cb1 \
+\cb3         textarea.style.opacity = \cf9 \strokec9 '0'\cf0 \strokec5 ;\cb1 \
+\cb3         document.body.appendChild(textarea);\cb1 \
+\cb3         textarea.select();\cb1 \
+\cb3         \cf8 \strokec8 try\cf0 \strokec5  \{\cb1 \
+\cb3           document.execCommand(\cf9 \strokec9 'copy'\cf0 \strokec5 );\cb1 \
+\cb3         \} \cf8 \strokec8 finally\cf0 \strokec5  \{\cb1 \
+\cb3           document.body.removeChild(textarea);\cb1 \
+\cb3         \}\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (nameInput) nameInput.addEventListener(\cf9 \strokec9 'input'\cf0 \strokec5 , validateName);\cb1 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (emailInput) emailInput.addEventListener(\cf9 \strokec9 'input'\cf0 \strokec5 , validateEmail);\cb1 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (phoneInput) phoneInput.addEventListener(\cf9 \strokec9 'input'\cf0 \strokec5 , validatePhone);\cb1 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (messageInput) \{\cb1 \
+\cb3         messageInput.addEventListener(\cf9 \strokec9 'input'\cf0 \strokec5 , () => \{\cb1 \
+\cb3           updateCounter();\cb1 \
+\cb3           validateMessage();\cb1 \
+\cb3         \});\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 /**\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf10 \cb3 \strokec10        * Renders the confirmation summary state and reflects webhook/fallback status.\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3       \cf8 \strokec8 function\cf0 \strokec5  showConfirmation(data, deliveryStatus) \{\cb1 \
+\cb3         summaryName.textContent = data.name;\cb1 \
+\cb3         summaryEmail.textContent = data.email;\cb1 \
+\cb3         summaryPhone.textContent = data.phone ? data.phone : \cf9 \strokec9 'Not provided'\cf0 \strokec5 ;\cb1 \
+\cb3         summaryMessage.textContent = data.message;\cb1 \
+\
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (confirmationEyebrow && confirmationHeading && confirmationSubcopy) \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (deliveryStatus === \cf9 \strokec9 'sent'\cf0 \strokec5 ) \{\cb1 \
+\cb3             confirmationEyebrow.textContent = \cf9 \strokec9 'LOGGED TO SHEET'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationEyebrow.className = \cf9 \strokec9 'text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationHeading.textContent = \cf9 \strokec9 'We have your note.'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationSubcopy.innerHTML =\cb1 \
+\cb3               \cf9 \strokec9 'Your note has been recorded and shared with Tzurix. You can also reach out directly at <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">info@tzurix.com</a>.'\cf0 \strokec5 ;\cb1 \
+\cb3           \} \cf8 \strokec8 else\cf0 \strokec5  \cf8 \strokec8 if\cf0 \strokec5  (deliveryStatus === \cf9 \strokec9 'fallback'\cf0 \strokec5 ) \{\cb1 \
+\cb3             confirmationEyebrow.textContent = \cf9 \strokec9 'SUMMARY READY'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationEyebrow.className = \cf9 \strokec9 'text-xs font-semibold tracking-eyebrow uppercase text-amber-300 mb-2'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationHeading.textContent = \cf9 \strokec9 'We have your note locally.'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationSubcopy.innerHTML =\cb1 \
+\cb3               \cf9 \strokec9 'The spreadsheet webhook could not be reached right now (offline, CORS, or unconfigured endpoint). Copy your summary below or send directly to <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">info@tzurix.com</a>.'\cf0 \strokec5 ;\cb1 \
+\cb3           \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
+\cb3             confirmationEyebrow.textContent = \cf9 \strokec9 'SUMMARY READY'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationEyebrow.className = \cf9 \strokec9 'text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationHeading.textContent = \cf9 \strokec9 'We have your note.'\cf0 \strokec5 ;\cb1 \
+\cb3             confirmationSubcopy.innerHTML =\cb1 \
+\cb3               \cf9 \strokec9 'No spreadsheet webhook is configured yet, so your note is ready to copy or send via email to <a href="mailto:info@tzurix.com" class="text-paper underline underline-offset-4">info@tzurix.com</a>.'\cf0 \strokec5 ;\cb1 \
+\cb3           \}\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (mailtoFallbackLink) \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  subject = encodeURIComponent(\cf9 \strokec9 `Tzurix Note from \cf0 \strokec5 $\{data.name\}\cf9 \strokec9 `\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  body = encodeURIComponent(formatSubmissionText(data));\cb1 \
+\cb3           mailtoFallbackLink.href = \cf9 \strokec9 `mailto:info@tzurix.com?subject=\cf0 \strokec5 $\{subject\}\cf9 \strokec9 &body=\cf0 \strokec5 $\{body\}\cf9 \strokec9 `\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         form.classList.add(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3         confirmationView.classList.remove(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3         confirmationView.scrollIntoView(\{ behavior: \cf9 \strokec9 'smooth'\cf0 \strokec5 , block: \cf9 \strokec9 'nearest'\cf0 \strokec5  \});\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 /**\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf10 \cb3 \strokec10        * Sends form payload to a Google Apps Script webhook endpoint.\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        * Uses text/plain to avoid unnecessary CORS preflight issues with Apps Script web apps,\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        * while still catching network/timeout/HTTP errors cleanly.\cf0 \cb1 \strokec5 \
+\cf10 \cb3 \strokec10        */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3       \cf8 \strokec8 async\cf0 \strokec5  \cf8 \strokec8 function\cf0 \strokec5  postToSheetWebhook(payload) \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  endpoint = \cf8 \strokec8 typeof\cf0 \strokec5  \cf13 \strokec13 SHEET_WEBHOOK_URL\cf0 \strokec5  === \cf9 \strokec9 'string'\cf0 \strokec5  ? \cf13 \strokec13 SHEET_WEBHOOK_URL\cf0 \strokec5 .trim() : \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!endpoint) \{\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf9 \strokec9 'unconfigured'\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  controller = \cf8 \strokec8 typeof\cf0 \strokec5  \cf13 \strokec13 AbortController\cf0 \strokec5  !== \cf9 \strokec9 'undefined'\cf0 \strokec5  ? \cf8 \strokec8 new\cf0 \strokec5  \cf13 \strokec13 AbortController\cf0 \strokec5 () : \cf8 \strokec8 null\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  timerId = controller\cb1 \
+\cb3           ? window.setTimeout(() => controller.abort(), \cf13 \strokec13 WEBHOOK_TIMEOUT_MS\cf0 \strokec5 )\cb1 \
+\cb3           : \cf8 \strokec8 null\cf0 \strokec5 ;\cb1 \
+\
+\cb3         \cf8 \strokec8 try\cf0 \strokec5  \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  response = \cf8 \strokec8 await\cf0 \strokec5  fetch(endpoint, \{\cb1 \
+\cb3             method: \cf9 \strokec9 'POST'\cf0 \strokec5 ,\cb1 \
+\cb3             headers: \{\cb1 \
+\cb3               \cf9 \strokec9 'Content-Type'\cf0 \strokec5 : \cf9 \strokec9 'text/plain;charset=utf-8'\cf0 \strokec5 ,\cb1 \
+\cb3             \},\cb1 \
+\cb3             body: \cf13 \strokec13 JSON\cf0 \strokec5 .stringify(payload),\cb1 \
+\cb3             signal: controller ? controller.signal : \cf8 \strokec8 undefined\cf0 \strokec5 ,\cb1 \
+\cb3           \});\cb1 \
+\
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (!response.ok) \{\cb1 \
+\cb3             \cf8 \strokec8 throw\cf0 \strokec5  \cf8 \strokec8 new\cf0 \strokec5  \cf13 \strokec13 Error\cf0 \strokec5 (\cf9 \strokec9 `Webhook responded with status \cf0 \strokec5 $\{response.status\}\cf9 \strokec9 `\cf0 \strokec5 );\cb1 \
+\cb3           \}\cb1 \
+\
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf9 \strokec9 'sent'\cf0 \strokec5 ;\cb1 \
+\cb3         \} \cf8 \strokec8 catch\cf0 \strokec5  (err) \{\cb1 \
+\cb3           \cf10 \strokec10 // If offline, timed out, or blocked by CORS/network, fall back gracefully to summary & mailto\cf0 \cb1 \strokec5 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5  \cf9 \strokec9 'fallback'\cf0 \strokec5 ;\cb1 \
+\cb3         \} \cf8 \strokec8 finally\cf0 \strokec5  \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (timerId !== \cf8 \strokec8 null\cf0 \strokec5 ) \{\cb1 \
+\cb3             window.clearTimeout(timerId);\cb1 \
+\cb3           \}\cb1 \
+\cb3         \}\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 // Handle form submission\cf0 \cb1 \strokec5 \
+\cb3       form.addEventListener(\cf9 \strokec9 'submit'\cf0 \strokec5 , \cf8 \strokec8 async\cf0 \strokec5  (event) => \{\cb1 \
+\cb3         event.preventDefault();\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (isSubmitting) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  isNameValid = validateName();\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  isEmailValid = validateEmail();\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  isPhoneValid = validatePhone();\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  isMessageValid = validateMessage();\cb1 \
+\
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (!isNameValid || !isEmailValid || !isPhoneValid || !isMessageValid) \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (formBannerError) \{\cb1 \
+\cb3             formBannerError.textContent = \cf9 \strokec9 'Please check the highlighted fields above before sending.'\cf0 \strokec5 ;\cb1 \
+\cb3             formBannerError.classList.remove(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3           \}\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  firstInvalid = form.querySelector(\cf9 \strokec9 '[aria-invalid="true"]'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (firstInvalid) \{\cb1 \
+\cb3             firstInvalid.focus();\cb1 \
+\cb3           \}\cb1 \
+\cb3           \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (formBannerError) \{\cb1 \
+\cb3           formBannerError.classList.add(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  submissionPayload = \{\cb1 \
+\cb3           timestamp: \cf8 \strokec8 new\cf0 \strokec5  \cf13 \strokec13 Date\cf0 \strokec5 ().toISOString(),\cb1 \
+\cb3           name: nameInput.value.trim(),\cb1 \
+\cb3           email: emailInput.value.trim(),\cb1 \
+\cb3           phone: phoneInput.value.trim(),\cb1 \
+\cb3           message: messageInput.value.trim(),\cb1 \
+\cb3           source: \cf9 \strokec9 'tzurix-web'\cf0 \strokec5 ,\cb1 \
+\cb3         \};\cb1 \
+\
+\cb3         lastSubmissionData = \{\cb1 \
+\cb3           name: submissionPayload.name,\cb1 \
+\cb3           email: submissionPayload.email,\cb1 \
+\cb3           phone: submissionPayload.phone,\cb1 \
+\cb3           message: submissionPayload.message,\cb1 \
+\cb3         \};\cb1 \
+\
+\cb3         isSubmitting = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  originalBtnText = submitBtn ? submitBtn.textContent : \cf9 \strokec9 'Get in Touch'\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (submitBtn) \{\cb1 \
+\cb3           submitBtn.disabled = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3           submitBtn.textContent = \cf9 \strokec9 'Sending...'\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  deliveryStatus = \cf8 \strokec8 await\cf0 \strokec5  postToSheetWebhook(submissionPayload);\cb1 \
+\
+\cb3         isSubmitting = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (submitBtn) \{\cb1 \
+\cb3           submitBtn.disabled = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3           submitBtn.textContent = originalBtnText;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         showConfirmation(lastSubmissionData, deliveryStatus);\cb1 \
+\cb3       \});\cb1 \
+\
+\cb3       \cf10 \strokec10 // Copy summary button\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (copySummaryBtn) \{\cb1 \
+\cb3         copySummaryBtn.addEventListener(\cf9 \strokec9 'click'\cf0 \strokec5 , () => \{\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (!lastSubmissionData) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\cb3           copyTextToClipboard(formatSubmissionText(lastSubmissionData), copySummaryFeedback);\cb1 \
+\cb3         \});\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 // Reset to send another message\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 if\cf0 \strokec5  (sendAnotherBtn) \{\cb1 \
+\cb3         sendAnotherBtn.addEventListener(\cf9 \strokec9 'click'\cf0 \strokec5 , () => \{\cb1 \
+\cb3           form.reset();\cb1 \
+\cb3           setFieldError(nameInput, nameError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3           setFieldError(emailInput, emailError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3           setFieldError(phoneInput, phoneError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3           setFieldError(messageInput, messageError, \cf9 \strokec9 ''\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (formBannerError) formBannerError.classList.add(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (copySummaryFeedback) copySummaryFeedback.classList.add(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3           updateCounter();\cb1 \
+\
+\cb3           confirmationView.classList.add(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3           form.classList.remove(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3           nameInput.focus();\cb1 \
+\cb3         \});\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf10 \strokec10 // Initialize counter on load\cf0 \cb1 \strokec5 \
+\cb3       updateCounter();\cb1 \
+\cb3     \})();\cb1 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 html\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+}
