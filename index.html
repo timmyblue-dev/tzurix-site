@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TZURIX — Early backing. Real solutions.</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5PD0KSQ94"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-L5PD0KSQ94');
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -334,7 +343,7 @@
               <div id="confirmation-view" class="hidden space-y-6" aria-live="polite">
                 <div class="border-b border-hairlineDark pb-5">
                   <p id="confirmation-eyebrow" class="text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2">
-                    NOTE RECEIVED
+                    SUBMISSION RECEIVED
                   </p>
                   <h3 id="confirmation-heading" class="text-2xl sm:text-3xl font-semibold tracking-tightHeading text-paper">
                     We have your note.
@@ -650,7 +659,7 @@
 
         if (confirmationEyebrow && confirmationHeading && confirmationSubcopy) {
           if (deliveryStatus === 'sent') {
-            confirmationEyebrow.textContent = 'LOGGED TO SHEET';
+            confirmationEyebrow.textContent = 'SUBMISSION RECEIVED';
             confirmationEyebrow.className = 'text-xs font-semibold tracking-eyebrow uppercase text-emerald-400 mb-2';
             confirmationHeading.textContent = 'We have your note.';
             confirmationSubcopy.innerHTML =
@@ -767,6 +776,12 @@
         }
 
         const deliveryStatus = await postToSheetWebhook(submissionPayload);
+
+        if (deliveryStatus === 'sent' && typeof gtag === 'function') {
+          gtag('event', 'contact_form_submit', {
+            form_source: 'tzurix-web',
+          });
+        }
 
         isSubmitting = false;
         if (submitBtn) {
