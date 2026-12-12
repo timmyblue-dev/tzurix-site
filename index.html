@@ -328,29 +328,6 @@
                     Email info@tzurix.com directly
                   </a>
                 </div>
-
-                <!-- Inline Spreadsheet Setup Note (Collapsible) -->
-                <div class="border-t border-hairlineDark pt-4">
-                  <button
-                    type="button"
-                    id="toggle-sheet-setup-btn"
-                    aria-expanded="false"
-                    aria-controls="sheet-setup-panel"
-                    class="text-xs text-neutral-400 hover:text-paper underline underline-offset-4 decoration-neutral-600 hover:decoration-paper transition-colors cursor-pointer"
-                  >
-                    Google Sheet setup &amp; Apps Script guide
-                  </button>
-
-                  <div id="sheet-setup-panel" class="hidden mt-3 rounded-md bg-canvas border border-hairlineDark p-4 text-xs text-neutral-300 space-y-2.5">
-                    <p class="font-medium text-paper">Connect this form to a Google Sheet:</p>
-                    <ol class="list-decimal list-inside space-y-1 text-neutral-300 leading-relaxed">
-                      <li>Open your Google Sheet and go to <span class="text-paper">Extensions &rarr; Apps Script</span>.</li>
-                      <li>Add a <span class="text-paper">doPost(e)</span> function that parses <span class="text-paper">e.postData.contents</span> and appends <span class="text-paper">timestamp</span>, <span class="text-paper">name</span>, <span class="text-paper">email</span>, <span class="text-paper">phone</span>, and <span class="text-paper">message</span>.</li>
-                      <li>Deploy as a <span class="text-paper">Web app</span> with access set to <span class="text-paper">Anyone</span>, then paste the web app URL into <span class="text-paper">SHEET_WEBHOOK_URL</span> inside the script tag of <span class="text-paper">index.html</span>.</li>
-                    </ol>
-                    <p id="webhook-status-note" class="text-neutral-400 pt-1"></p>
-                  </div>
-                </div>
               </form>
 
               <!-- CONFIRMATION / SUMMARY VIEW (Hidden until valid submit) -->
@@ -474,10 +451,6 @@
       const confirmationView = document.getElementById('confirmation-view');
       const submitBtn = document.getElementById('submit-contact-btn');
 
-      const toggleSheetSetupBtn = document.getElementById('toggle-sheet-setup-btn');
-      const sheetSetupPanel = document.getElementById('sheet-setup-panel');
-      const webhookStatusNote = document.getElementById('webhook-status-note');
-
       const nameInput = document.getElementById('founder-name');
       const emailInput = document.getElementById('founder-email');
       const phoneInput = document.getElementById('founder-phone');
@@ -508,23 +481,6 @@
 
       let lastSubmissionData = null;
       let isSubmitting = false;
-
-      // Display current webhook configuration state inside the setup guide
-      if (webhookStatusNote) {
-        const trimmedUrl = typeof SHEET_WEBHOOK_URL === 'string' ? SHEET_WEBHOOK_URL.trim() : '';
-        webhookStatusNote.textContent = trimmedUrl
-          ? 'Status: Webhook URL configured. Submissions will POST to your Google Sheet.'
-          : 'Status: No SHEET_WEBHOOK_URL set yet. Submissions currently show a local summary and email fallback.';
-      }
-
-      // Toggle inline Apps Script setup instructions
-      if (toggleSheetSetupBtn && sheetSetupPanel) {
-        toggleSheetSetupBtn.addEventListener('click', () => {
-          const isExpanded = toggleSheetSetupBtn.getAttribute('aria-expanded') === 'true';
-          toggleSheetSetupBtn.setAttribute('aria-expanded', String(!isExpanded));
-          sheetSetupPanel.classList.toggle('hidden', isExpanded);
-        });
-      }
 
       /**
        * Scrolls smoothly to the contact section and focuses the first relevant input
